@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="60%" r="60%">
+      <stop offset="0%" stop-color="#fffae6" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#ffd166" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff006e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fire" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffae6"/>
+      <stop offset="40%" stop-color="#ff9f1c"/>
+      <stop offset="100%" stop-color="#ff006e"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  <g id="phoenix" transform="translate(300,340)">
+    <!-- body -->
+    <path d="M0,-40 C-40,-80 -60,-140 -10,-190 C40,-140 20,-80 0,-40 Z" fill="url(#fire)" />
+    <!-- wings -->
+    <path d="M0,-60 C-40,-80 -160,-80 -260,-160 C-160,-120 -80,-160 -20,-140" fill="url(#fire)" opacity="0.85"/>
+    <path d="M0,-60 C40,-80 160,-80 260,-160 C160,-120 80,-160 20,-140" fill="url(#fire)" opacity="0.85"/>
+    <!-- tail flames -->
+    <path d="M0,-40 C-10,40 -40,120 -10,220 C40,120 10,40 0,-40 Z" fill="url(#fire)" opacity="0.9"/>
+    <!-- head -->
+    <path d="M-6,-60 C-4,-72 4,-72 6,-60 C8,-52 4,-48 0,-48 C-4,-48 -8,-52 -6,-60 Z" fill="#3a0ca3"/>
+  </g>
+</svg>
